@@ -1,0 +1,44 @@
+:root { --bg:#f6fbfa; --fg:#0b1f1e; --brand:#0f766e; --muted:#5b7270; --card:#ffffff; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0b1514; --fg:#e8f4f2; --brand:#2dd4bf; --muted:#8fb0ac; --card:#13211f; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg);
+  font-family: system-ui, "Noto Sans Devanagari", sans-serif;
+  padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom); }
+main { max-width: 480px; margin: 0 auto; padding: 24px 0 40px; text-align: center; }
+h1 { margin: 0; font-size: 28px; color: var(--brand); }
+header p { margin: 4px 0 0; color: var(--muted); }
+
+.orb { width: 140px; height: 140px; margin: 36px auto 16px; border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #5eead4, var(--brand));
+  opacity: .45; transition: opacity .3s, transform .3s; }
+[data-state="listening"] .orb { opacity: 1; animation: pulse 1.6s ease-in-out infinite; }
+[data-state="connecting"] .orb, [data-state="thinking"] .orb { opacity: .8; animation: spin 1.2s linear infinite;
+  background: conic-gradient(var(--brand), #5eead4, var(--brand)); }
+[data-state="speaking"] .orb { opacity: 1; animation: talk .5s ease-in-out infinite alternate; }
+@keyframes pulse { 50% { transform: scale(1.08); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes talk { to { transform: scale(1.15); } }
+@media (prefers-reduced-motion: reduce) { .orb { animation: none !important; } }
+
+#status { min-height: 1.5em; font-size: 18px; margin: 0 0 20px; }
+button { width: 100%; padding: 18px; font-size: 18px; border: 0; border-radius: 14px;
+  background: var(--brand); color: #fff; cursor: pointer; }
+[data-state="idle"] button { color: #00201d; }
+button:active { transform: scale(.98); }
+.hint { color: var(--muted); font-size: 14px; margin-top: 14px; }
+
+.card { margin-top: 20px; padding: 16px; text-align: left; background: var(--card);
+  border: 2px solid var(--brand); border-radius: 14px; }
+.card h2 { margin: 0 0 8px; font-size: 18px; color: var(--brand); }
+.card dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0; }
+.card dt { color: var(--muted); } .card dd { margin: 0; font-weight: 600; }
+.card .big { font-size: 22px; letter-spacing: 2px; }
+.card p { color: var(--muted); font-size: 13px; margin: 10px 0 0; }
+
+details { margin-top: 20px; text-align: left; }
+summary { cursor: pointer; color: var(--muted); }
+#log { max-height: 260px; overflow-y: auto; margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.line { padding: 8px 12px; border-radius: 12px; max-width: 85%; font-size: 15px; background: var(--card); }
+.line.user { align-self: flex-end; background: var(--brand); color: #00201d; }

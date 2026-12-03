@@ -107,9 +107,16 @@ async def _get_slots(params: FunctionCallParams):
 
 async def _book(params: FunctionCallParams):
     a = params.arguments
-    await params.result_callback(
-        tools.book_appointment(a["patient_name"], a["phone"], int(a["slot_id"]))
-    )
+    result = tools.book_appointment(a["patient_name"], a["phone"], int(a["slot_id"]))
+    await params.result_callback(result)
+    if result.get("success"):
+        try:
+            from pipecat.processors.frameworks.rtvi import RTVIServerMessageFrame
+            await params.llm.push_frame(
+                RTVIServerMessageFrame(data={"type": "booking_confirmed", **result})
+            )
+        except Exception as e:
+            logger.warning(f"Booking card not sent to UI: {e}")
 
 
 async def _cancel(params: FunctionCallParams):
