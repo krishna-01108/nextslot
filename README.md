@@ -12,15 +12,14 @@
 **Demo video:** [Watch on YouTube](https://youtube.com/shorts/qRVho4LjbuM?si=uHaCDGXuIix7x8K9)
 
 ### Screenshots
-
-| Home screen | Live conversation | Booking confirmation |
-|---|---|---|
-| ![Home screen](docs/screenshots/home.png) | ![Conversation](docs/screenshots/conversation.png) | ![Booking card](docs/screenshots/booking-card.png) |
-
-| Installed on phone | 
-|---|
-| ![Phone app](docs/screenshots/phone.png) |
-
+<table>
+  <tr>
+    <td align="center"><b>Home screen</b><br><img src="docs/screenshots/home.png" width="250" alt="Home screen"></td>
+    <td align="center"><b>Live conversation</b><br><img src="docs/screenshots/conversation.png" width="250" alt="Live conversation"></td>
+    <td align="center"><b>Booking confirmation</b><br><img src="docs/screenshots/booking-card.png" width="250" alt="Booking confirmation card"></td>
+    <td align="center"><b>Installed on phone</b><br><img src="docs/screenshots/phone.png" width="250" alt="Installed on phone"></td>
+  </tr>
+</table>
 ---
 
 ## The problem
