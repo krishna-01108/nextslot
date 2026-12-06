@@ -9,7 +9,7 @@
 
 ## Demo
 
-**Demo video:** [Watch on YouTube / Drive](ADD_VIDEO_LINK_HERE)
+**Demo video:** [Watch on YouTube / Drive](https://youtube.com/shorts/qRVho4LjbuM?si=uHaCDGXuIix7x8K9)
 
 ### Screenshots
 
