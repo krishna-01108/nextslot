@@ -267,10 +267,3 @@ Browsers only allow the microphone on **HTTPS** pages (or `localhost`), so a pla
 
 ---
 
-## Author
-
-Built by **<your name>** for the hackathon, problem statement **C2. Voice is the interface**.
-
-## License
-
-Add your preferred license here (for example MIT).
