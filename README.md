@@ -9,7 +9,7 @@
 
 ## Demo
 
-**Demo video:** [Watch on YouTube / Drive](https://youtube.com/shorts/qRVho4LjbuM?si=uHaCDGXuIix7x8K9)
+**Demo video:** [Watch on YouTube](https://youtube.com/shorts/qRVho4LjbuM?si=uHaCDGXuIix7x8K9)
 
 ### Screenshots
 
@@ -115,8 +115,8 @@ nextslot/
 │   │   └── style.css
 │   └── public/
 │       ├── manifest.json # PWA manifest
-│       ├── sw.js         # Minimal service worker
-│       └── icon-*.png
+│       ├── icon-192.png
+│       └── icon-512.png
 ├── docs/
 │   └── screenshots/      # Images used in this README
 └── README.md
@@ -137,7 +137,7 @@ nextslot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/nextslot.git
+git clone https://github.com/krishna-01108/nextslot.git
 cd nextslot
 ```
 
